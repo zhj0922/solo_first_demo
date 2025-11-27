@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>下班倒计时</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">下班倒计时</h1>
+        <div class="countdown">
+            <div class="time" id="time">00:00</div>
+            <div class="label">距离18:00还有</div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-label">今日工作进度</div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="progress-percentage" id="progressPercentage">0%</div>
+        </div>
+        
+        <div class="fishing-index">
+            <div class="fishing-title">摸鱼指数</div>
+            <div class="fishing-text" id="fishingText">加油，刚开始工作，效率满满！</div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
